@@ -1,0 +1,83 @@
+{
+  "args": {
+    "bench_name": "sir",
+    "epochs": 1500,
+    "warm_epochs": 250,
+    "n_ICs": 4,
+    "nx": 129,
+    "nt": 81,
+    "T": null,
+    "width": 64,
+    "depth": 3,
+    "activation": "relu",
+    "chi_kind": "quintic",
+    "eps": 0.05,
+    "noise_std": 0.001,
+    "lam_end": 1000.0,
+    "mu_end": 1000.0,
+    "seed": 9,
+    "out": "runs/comparison/sir_s9_uncon",
+    "arms": "uncon",
+    "soft_weight": 10.0
+  },
+  "bench": {
+    "name": "sir",
+    "N": 3,
+    "d_true": [
+      0.005,
+      0.01,
+      0.005
+    ]
+  },
+  "unconstrained": {
+    "enabled": false,
+    "eta_qpos": 0.0,
+    "f_errors": {
+      "Linf_per_n": [
+        0.4351193308830261,
+        0.4039698839187622,
+        0.049515098333358765
+      ],
+      "Linf": 0.4351193308830261,
+      "L2": 0.0835781991481781
+    },
+    "state_error_rel": 0.0011308025657352587,
+    "D_hat_mean_per_species": [
+      0.005053390748798847,
+      0.007630451582372189,
+      0.0021730135194957256
+    ],
+    "D_true": [
+      0.005,
+      0.01,
+      0.005
+    ],
+    "state_negativity_uhat": 0.0038946771528571844,
+    "state_negativity_hard": 0.05769777521848982,
+    "qpos_viol_of_f_bar": {
+      "per_n": [
+        0.3676083981990814,
+        0.011771047487854958,
+        0.0006457917625084519
+      ],
+      "max": 0.3676083981990814
+    },
+    "elapsed_sec": 246.5404555797577,
+    "f_errors_tube_alpha0p1": {
+      "L2_abs": 0.012092027548046365,
+      "Linf_abs": 0.07364646522666513,
+      "L2_rel": 0.1573718353923524,
+      "Linf_rel": 0.15281244994025925,
+      "f_true_L2": 0.07683730394259598,
+      "f_true_Linf": 0.48194021662146375,
+      "alpha": 0.1,
+      "tube_radius_per_species": [
+        0.10067867580204928,
+        0.04432654537768175,
+        0.09841887229244445
+      ],
+      "n_points": 4000,
+      "frac_clipped": 0.58775
+    }
+  }
+}

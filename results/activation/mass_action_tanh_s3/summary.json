@@ -1,0 +1,161 @@
+{
+  "args": {
+    "bench_name": "mass_action",
+    "epochs": 1500,
+    "warm_epochs": 250,
+    "n_ICs": 4,
+    "nx": 129,
+    "nt": 81,
+    "T": null,
+    "width": 64,
+    "depth": 3,
+    "activation": "tanh",
+    "chi_kind": "quintic",
+    "eps": 0.05,
+    "noise_std": 0.001,
+    "lam_end": 1000.0,
+    "mu_end": 1000.0,
+    "seed": 3,
+    "enabled": 1,
+    "tls_rescale": false,
+    "share_D": false,
+    "D_init_value": null,
+    "d_override": null,
+    "diverse_ICs": false,
+    "eta_gradf": null,
+    "eta_R0": null,
+    "D_refine_ls": false,
+    "K_kind": "identity",
+    "K_stride": 2,
+    "K_modes": 16,
+    "front_weight": "none",
+    "front_weight_eps": 1.0,
+    "out": "runs/activation/mass_action_tanh_s3"
+  },
+  "bench": {
+    "name": "mass_action",
+    "d_true": [
+      0.01,
+      0.01,
+      0.01
+    ],
+    "L": 20.0,
+    "T": 15.0,
+    "N": 3,
+    "mass_weights": [
+      1.0,
+      1.0,
+      2.0
+    ]
+  },
+  "f_errors": {
+    "Linf_per_n": [
+      0.6872081160545349,
+      0.6871170401573181,
+      0.6876516938209534
+    ],
+    "Linf": 0.6876516938209534,
+    "L2": 0.22057823836803436
+  },
+  "state_error_rel": 0.0019923784634612034,
+  "D_hat_mean_per_species": [
+    0.008852952159941196,
+    0.008607840165495872,
+    0.00016874262655619532
+  ],
+  "D_hat_per_IC": [
+    [
+      0.00886903703212738,
+      0.008634118363261223,
+      0.00016734526434447616
+    ],
+    [
+      0.008937574923038483,
+      0.008475704118609428,
+      0.00016496199532411993
+    ],
+    [
+      0.008860141038894653,
+      0.008621362037956715,
+      0.00016791063535492867
+    ],
+    [
+      0.008745056577026844,
+      0.00870017521083355,
+      0.00017475261120125651
+    ]
+  ],
+  "D_true": [
+    0.01,
+    0.01,
+    0.01
+  ],
+  "state_negativity_uhat": 0.002121550962328911,
+  "state_negativity_utrue": 0.0,
+  "qpos_viol_of_f_bar": {
+    "per_n": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max": 0.0
+  },
+  "elapsed_sec": 200.7962040901184,
+  "f_errors_onmanifold": {
+    "L2_abs": 0.0001413453396256089,
+    "Linf_abs": 0.0005763918108510294,
+    "L2_rel": 234.71294006372085,
+    "Linf_rel": 142.2546417446031,
+    "f_true_L2": 6.022051429598891e-07,
+    "f_true_Linf": 4.051831306045215e-06,
+    "n_points": 41796
+  },
+  "f_errors_tube_alpha0p05": {
+    "L2_abs": 0.00526575707982612,
+    "Linf_abs": 0.030211005234429433,
+    "L2_rel": 0.9939288941979517,
+    "Linf_rel": 1.0,
+    "f_true_L2": 0.005297921320694987,
+    "f_true_Linf": 0.030211005234429433,
+    "alpha": 0.05,
+    "tube_radius_per_species": [
+      0.041538763276412684,
+      0.03815631239802243,
+      1.5222687052869368e-06
+    ],
+    "n_points": 4000,
+    "frac_clipped": 0.75
+  },
+  "f_errors_tube_alpha0p1": {
+    "L2_abs": 0.010649685968979486,
+    "Linf_abs": 0.06199183304320014,
+    "L2_rel": 0.9960174225742756,
+    "Linf_rel": 1.0,
+    "f_true_L2": 0.010692268757161536,
+    "f_true_Linf": 0.06199183304320014,
+    "alpha": 0.1,
+    "tube_radius_per_species": [
+      0.08307752655282537,
+      0.07631262479604486,
+      3.0445374105738735e-06
+    ],
+    "n_points": 4000,
+    "frac_clipped": 0.765
+  },
+  "f_errors_tube_alpha0p25": {
+    "L2_abs": 0.0279469292867441,
+    "Linf_abs": 0.17327487818309883,
+    "L2_rel": 0.9979660882398501,
+    "Linf_rel": 1.0,
+    "f_true_L2": 0.02800388672127641,
+    "f_true_Linf": 0.17327487818309883,
+    "alpha": 0.25,
+    "tube_radius_per_species": [
+      0.2076938163820634,
+      0.19078156199011215,
+      7.611343526434683e-06
+    ],
+    "n_points": 4000,
+    "frac_clipped": 0.79
+  }
+}

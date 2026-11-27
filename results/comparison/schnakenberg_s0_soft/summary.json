@@ -1,0 +1,77 @@
+{
+  "args": {
+    "bench_name": "schnakenberg",
+    "epochs": 1500,
+    "warm_epochs": 250,
+    "n_ICs": 4,
+    "nx": 129,
+    "nt": 81,
+    "T": null,
+    "width": 64,
+    "depth": 3,
+    "activation": "relu",
+    "chi_kind": "quintic",
+    "eps": 0.05,
+    "noise_std": 0.001,
+    "lam_end": 1000.0,
+    "mu_end": 1000.0,
+    "seed": 0,
+    "out": "runs/comparison/schnakenberg_s0_soft",
+    "arms": "soft",
+    "soft_weight": 10.0
+  },
+  "bench": {
+    "name": "schnakenberg",
+    "N": 2,
+    "d_true": [
+      0.005,
+      0.1
+    ]
+  },
+  "soft": {
+    "enabled": false,
+    "eta_qpos": 10.0,
+    "f_errors": {
+      "Linf_per_n": [
+        3.742908477783203,
+        4.011752128601074
+      ],
+      "Linf": 4.011752128601074,
+      "L2": 0.8600693345069885
+    },
+    "state_error_rel": 0.003292060315176737,
+    "D_hat_mean_per_species": [
+      0.0029585654847323895,
+      0.07540278881788254
+    ],
+    "D_true": [
+      0.005,
+      0.1
+    ],
+    "state_negativity_uhat": 0.0,
+    "state_negativity_hard": 0.0,
+    "qpos_viol_of_f_bar": {
+      "per_n": [
+        0.0,
+        0.0009986869990825653
+      ],
+      "max": 0.0009986869990825653
+    },
+    "elapsed_sec": 207.06135416030884,
+    "f_errors_tube_alpha0p1": {
+      "L2_abs": 0.040739782274131574,
+      "Linf_abs": 0.7829773680338707,
+      "L2_rel": 0.18822134272063526,
+      "Linf_rel": 0.3886680284695378,
+      "f_true_L2": 0.21644613562553844,
+      "f_true_Linf": 2.014514471686825,
+      "alpha": 0.1,
+      "tube_radius_per_species": [
+        0.1879512402566737,
+        0.09803656071912024
+      ],
+      "n_points": 4000,
+      "frac_clipped": 0.0
+    }
+  }
+}

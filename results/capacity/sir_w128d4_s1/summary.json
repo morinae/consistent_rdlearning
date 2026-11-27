@@ -1,0 +1,104 @@
+{
+  "args": {
+    "bench_name": "sir",
+    "epochs": 1500,
+    "warm_epochs": 250,
+    "n_ICs": 4,
+    "nx": 129,
+    "nt": 81,
+    "T": null,
+    "width": 128,
+    "depth": 4,
+    "activation": "relu",
+    "chi_kind": "quintic",
+    "eps": 0.05,
+    "noise_std": 0.001,
+    "lam_end": 1000.0,
+    "mu_end": 1000.0,
+    "seed": 1,
+    "enabled": 1,
+    "tls_rescale": false,
+    "share_D": false,
+    "D_init_value": null,
+    "d_override": null,
+    "diverse_ICs": false,
+    "eta_gradf": null,
+    "eta_R0": null,
+    "D_refine_ls": false,
+    "K_kind": "identity",
+    "K_stride": 2,
+    "K_modes": 16,
+    "front_weight": "none",
+    "front_weight_eps": 1.0,
+    "out": "runs/capacity/sir_w128d4_s1"
+  },
+  "bench": {
+    "name": "sir",
+    "d_true": [
+      0.005,
+      0.01,
+      0.005
+    ],
+    "L": 20.0,
+    "T": 10.0,
+    "N": 3,
+    "mass_weights": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "f_errors": {
+    "Linf_per_n": [
+      0.5666793584823608,
+      0.4739606976509094,
+      0.09363295137882233
+    ],
+    "Linf": 0.5666793584823608,
+    "L2": 0.10550972074270248
+  },
+  "state_error_rel": 0.001752105981707145,
+  "D_hat_mean_per_species": [
+    0.005799885373562574,
+    0.009225517511367798,
+    0.002223067218437791
+  ],
+  "D_hat_per_IC": [
+    [
+      0.0032790841069072485,
+      0.006811977829784155,
+      0.0003119220200460404
+    ],
+    [
+      0.004200329538434744,
+      0.007299607619643211,
+      0.0013388440711423755
+    ],
+    [
+      0.007992544211447239,
+      0.010738286189734936,
+      0.00402294984087348
+    ],
+    [
+      0.00772758387029171,
+      0.012052197940647602,
+      0.0032185532618314028
+    ]
+  ],
+  "D_true": [
+    0.005,
+    0.01,
+    0.005
+  ],
+  "state_negativity_uhat": 0.009421081282198429,
+  "state_negativity_utrue": 0.0,
+  "qpos_viol_of_f_bar": {
+    "per_n": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max": 0.0
+  },
+  "elapsed_sec": 616.9737820625305
+}

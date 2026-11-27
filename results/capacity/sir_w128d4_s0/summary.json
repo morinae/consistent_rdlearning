@@ -1,0 +1,104 @@
+{
+  "args": {
+    "bench_name": "sir",
+    "epochs": 1500,
+    "warm_epochs": 250,
+    "n_ICs": 4,
+    "nx": 129,
+    "nt": 81,
+    "T": null,
+    "width": 128,
+    "depth": 4,
+    "activation": "relu",
+    "chi_kind": "quintic",
+    "eps": 0.05,
+    "noise_std": 0.001,
+    "lam_end": 1000.0,
+    "mu_end": 1000.0,
+    "seed": 0,
+    "enabled": 1,
+    "tls_rescale": false,
+    "share_D": false,
+    "D_init_value": null,
+    "d_override": null,
+    "diverse_ICs": false,
+    "eta_gradf": null,
+    "eta_R0": null,
+    "D_refine_ls": false,
+    "K_kind": "identity",
+    "K_stride": 2,
+    "K_modes": 16,
+    "front_weight": "none",
+    "front_weight_eps": 1.0,
+    "out": "runs/capacity/sir_w128d4_s0"
+  },
+  "bench": {
+    "name": "sir",
+    "d_true": [
+      0.005,
+      0.01,
+      0.005
+    ],
+    "L": 20.0,
+    "T": 10.0,
+    "N": 3,
+    "mass_weights": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "f_errors": {
+    "Linf_per_n": [
+      0.6185644268989563,
+      0.595943033695221,
+      0.05706565082073212
+    ],
+    "Linf": 0.6185644268989563,
+    "L2": 0.121036097407341
+  },
+  "state_error_rel": 0.0016410960740072548,
+  "D_hat_mean_per_species": [
+    0.004425469785928726,
+    0.008281588554382324,
+    0.001644662581384182
+  ],
+  "D_hat_per_IC": [
+    [
+      0.003178936894983053,
+      0.0066354223527014256,
+      0.0004974203184247017
+    ],
+    [
+      0.003571558278053999,
+      0.00719304708763957,
+      0.0011464633280411363
+    ],
+    [
+      0.003322490258142352,
+      0.006824481301009655,
+      0.0006802387651987374
+    ],
+    [
+      0.0076288944110274315,
+      0.012473402544856071,
+      0.004254527855664492
+    ]
+  ],
+  "D_true": [
+    0.005,
+    0.01,
+    0.005
+  ],
+  "state_negativity_uhat": 0.0025172228924930096,
+  "state_negativity_utrue": 0.0,
+  "qpos_viol_of_f_bar": {
+    "per_n": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max": 0.0
+  },
+  "elapsed_sec": 630.2276244163513
+}

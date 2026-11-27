@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lccccc}
+\toprule
+$K^m$ &
+$\dfrac{\|f^\dagger-\bar f_\theta\|_{L^2(U_{\mathrm{tube}})}}{\|f^\dagger\|_{L^2(U_{\mathrm{tube}})}}$ &
+state err.\ &
+$|D^m_S-d^\dagger_S|/d^\dagger_S$ &
+$|D^m_I-d^\dagger_I|/d^\dagger_I$ &
+$|D^m_R-d^\dagger_R|/d^\dagger_R$ \\
+\midrule
+$\mathrm{Id}$ & $16\%$ & $0.19\%$ & $26\%$ & $11\%$ & $51\%$ \\
+stride-2 subsample & $21\%$ & $3.17\%$ & $44\%$ & $77\%$ & $52\%$ \\
+Fourier-truncate (16 modes) & $14\%$ & $0.62\%$ & $36\%$ & $18\%$ & $45\%$ \\
+\bottomrule
+\end{tabular}
+\caption{Recovery on B4 under three observation operators at the universal recipe, medians over $n=5$ seeds. In each case the warm-up state is initialized at a data-consistent lift of the measurements. $\mathcal{Q}(\bar f_\theta)=0$ exactly under all three by construction, the reaction-term error is relative to $\|f^\dagger\|_{L^2(U_{\mathrm{tube}})}$ over the generalization tube of Subsection~\ref{subsec:num_setup}.}
+\label{tab:observation}
+\end{table}

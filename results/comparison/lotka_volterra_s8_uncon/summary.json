@@ -1,0 +1,77 @@
+{
+  "args": {
+    "bench_name": "lotka_volterra",
+    "epochs": 1500,
+    "warm_epochs": 250,
+    "n_ICs": 4,
+    "nx": 129,
+    "nt": 81,
+    "T": null,
+    "width": 64,
+    "depth": 3,
+    "activation": "relu",
+    "chi_kind": "quintic",
+    "eps": 0.05,
+    "noise_std": 0.001,
+    "lam_end": 1000.0,
+    "mu_end": 1000.0,
+    "seed": 8,
+    "out": "runs/comparison/lotka_volterra_s8_uncon",
+    "arms": "uncon",
+    "soft_weight": 10.0
+  },
+  "bench": {
+    "name": "lotka_volterra",
+    "N": 2,
+    "d_true": [
+      0.01,
+      0.01
+    ]
+  },
+  "unconstrained": {
+    "enabled": false,
+    "eta_qpos": 0.0,
+    "f_errors": {
+      "Linf_per_n": [
+        0.4376637935638428,
+        0.4180481433868408
+      ],
+      "Linf": 0.4376637935638428,
+      "L2": 0.07142971456050873
+    },
+    "state_error_rel": 0.001853684973222205,
+    "D_hat_mean_per_species": [
+      0.0037093020509928465,
+      0.003717106766998768
+    ],
+    "D_true": [
+      0.01,
+      0.01
+    ],
+    "state_negativity_uhat": 0.0,
+    "state_negativity_hard": 0.07251848585174052,
+    "qpos_viol_of_f_bar": {
+      "per_n": [
+        0.5515292286872864,
+        0.3194817900657654
+      ],
+      "max": 0.5515292286872864
+    },
+    "elapsed_sec": 191.701824426651,
+    "f_errors_tube_alpha0p1": {
+      "L2_abs": 0.02229991315893188,
+      "Linf_abs": 0.1457404351633147,
+      "L2_rel": 0.04400461575051358,
+      "Linf_rel": 0.10392665033780757,
+      "f_true_L2": 0.5067630469803981,
+      "f_true_Linf": 1.4023393873428407,
+      "alpha": 0.1,
+      "tube_radius_per_species": [
+        0.15076516059973,
+        0.1502364572348195
+      ],
+      "n_points": 4000,
+      "frac_clipped": 0.0
+    }
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "args": {
+    "bench_name": "lotka_volterra",
+    "epochs": 1500,
+    "warm_epochs": 250,
+    "n_ICs": 4,
+    "nx": 129,
+    "nt": 81,
+    "T": null,
+    "width": 64,
+    "depth": 3,
+    "activation": "requ",
+    "chi_kind": "quintic",
+    "eps": 0.05,
+    "noise_std": 0.001,
+    "lam_end": 1000.0,
+    "mu_end": 1000.0,
+    "seed": 2,
+    "enabled": 1,
+    "tls_rescale": false,
+    "share_D": false,
+    "D_init_value": null,
+    "d_override": null,
+    "diverse_ICs": false,
+    "eta_gradf": null,
+    "eta_R0": null,
+    "D_refine_ls": false,
+    "K_kind": "identity",
+    "K_stride": 2,
+    "K_modes": 16,
+    "front_weight": "none",
+    "front_weight_eps": 1.0,
+    "out": "runs/activation/lotka_volterra_requ_s2"
+  },
+  "bench": {
+    "name": "lotka_volterra",
+    "d_true": [
+      0.01,
+      0.01
+    ],
+    "L": 20.0,
+    "T": 10.0,
+    "N": 2,
+    "mass_weights": null
+  },
+  "f_errors": {
+    "Linf_per_n": [
+      1.2005467414855957,
+      1.3505988121032715
+    ],
+    "Linf": 1.3505988121032715,
+    "L2": 0.12315128743648529
+  },
+  "state_error_rel": 0.001649060611881451,
+  "D_hat_mean_per_species": [
+    0.01166511420160532,
+    0.012261023744940758
+  ],
+  "D_hat_per_IC": [
+    [
+      0.009035081602633,
+      0.010642293840646744
+    ],
+    [
+      0.014430957846343517,
+      0.014350416138768196
+    ],
+    [
+      0.014543280936777592,
+      0.014088712632656097
+    ],
+    [
+      0.00865113828331232,
+      0.00996266957372427
+    ]
+  ],
+  "D_true": [
+    0.01,
+    0.01
+  ],
+  "state_negativity_uhat": 0.0,
+  "state_negativity_utrue": 0.0,
+  "qpos_viol_of_f_bar": {
+    "per_n": [
+      0.0,
+      0.0
+    ],
+    "max": 0.0
+  },
+  "elapsed_sec": 256.10175609588623,
+  "f_errors_onmanifold": {
+    "L2_abs": 0.009742376521611626,
+    "Linf_abs": 0.06333347457283345,
+    "L2_rel": 0.0187427473989406,
+    "Linf_rel": 0.04863256323880762,
+    "f_true_L2": 0.5197944737900216,
+    "f_true_Linf": 1.3022853486425912,
+    "n_points": 41796
+  },
+  "f_errors_tube_alpha0p05": {
+    "L2_abs": 0.010472358843827348,
+    "Linf_abs": 0.08162463747418736,
+    "L2_rel": 0.019957890338891674,
+    "Linf_rel": 0.061255869050891844,
+    "f_true_L2": 0.5247227370229609,
+    "f_true_Linf": 1.3325194587701137,
+    "alpha": 0.05,
+    "tube_radius_per_species": [
+      0.08333613118931599,
+      0.08289179724730854
+    ],
+    "n_points": 4000,
+    "frac_clipped": 0.0
+  },
+  "f_errors_tube_alpha0p1": {
+    "L2_abs": 0.012952041358815213,
+    "Linf_abs": 0.1616401469418176,
+    "L2_rel": 0.02416868198648523,
+    "Linf_rel": 0.11717661523737945,
+    "f_true_L2": 0.5359018487668381,
+    "f_true_Linf": 1.3794573824680187,
+    "alpha": 0.1,
+    "tube_radius_per_species": [
+      0.16667226237863197,
+      0.16578359449461708
+    ],
+    "n_points": 4000,
+    "frac_clipped": 0.0
+  },
+  "f_errors_tube_alpha0p25": {
+    "L2_abs": 0.05307284184068203,
+    "Linf_abs": 1.1682090396523601,
+    "L2_rel": 0.08701044257938853,
+    "Linf_rel": 0.5835244457458747,
+    "f_true_L2": 0.6099594516170659,
+    "f_true_Linf": 2.0019881740500653,
+    "alpha": 0.25,
+    "tube_radius_per_species": [
+      0.41668065594657994,
+      0.41445898623654265
+    ],
+    "n_points": 4000,
+    "frac_clipped": 0.0
+  }
+}
