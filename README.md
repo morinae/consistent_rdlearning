@@ -97,7 +97,7 @@ The code was written with the assistance of Claude (Anthropic).
 ## Publication
 > [!IMPORTANT]
 > If you use this code, please cite the following associated publication.
-* E. Morina and M. Holler. Physically Consistent Model Learning for Reaction-Diffusion Systems. Submitted, 2026.
+* E. Morina and M. Holler. Physically Consistent Model Learning for Reaction-Diffusion Systems. ArXiv preprint 2512.14240, 2026.
 
 ## License
 The code in this project is licensed under the GPLv3 license - see the [LICENSE](LICENSE) file for details.
