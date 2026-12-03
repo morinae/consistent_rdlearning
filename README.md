@@ -86,13 +86,13 @@ Calling a module with `--help` lists its options. Some options are not used in t
 
 One directory per run with its `summary.json` and the trained network(s), grouped as the scripts above (`recovery`, `comparison`, `penalty_weight`, `transition`, `activation`, `observation`, `noise`, `identifiability`, `capacity`, `schedules_fixed_noise`, `schedules_coupled`), and the cached roll-outs of Figure 1 in `figure_rollout`.
 
-## Authors of the code
+## Authors
 * Erion Morina [erion.morina@uni-graz.at](mailto:erion.morina@uni-graz.at)
 * Martin Holler [martin.holler@uni-graz.at](mailto:martin.holler@uni-graz.at)
 
 EM is affiliated with the Department of Mathematics and Scientific Computing, University of Graz, Graz, Austria. MH is affiliated with the IDea_Lab - The Interdisciplinary Digital Lab at the University of Graz, Graz, Austria.
 
-The code was written with the assistance of Claude (Anthropic).
+The code was written with the assistance of Claude Opus 5.5 (Anthropic).
 
 ## Publication
 > [!IMPORTANT]
