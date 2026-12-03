@@ -38,8 +38,8 @@ which takes about 10 hours with 6 runs in parallel on a 14-core laptop. The runs
 
 | script | runs | paper |
 |---|---|---|
-| `scripts/recovery.sh` | 50 | Table 2 (row B1), text of Subsection 5.2 and Appendix B |
-| `scripts/comparison.sh` | 120 | Tables 2 and 3 |
+| `scripts/recovery.sh` | 50 | text of Subsection 5.2 and Appendix B |
+| `scripts/comparison.sh` | 150 | Tables 2 and 3 |
 | `scripts/penalty_weight.sh` | 14 | Table 6 |
 | `scripts/transition.sh` | 1 | Table 4, Figure 2 |
 | `scripts/appendix.sh` | 143 | Tables 7 and 8, text of Appendix B |

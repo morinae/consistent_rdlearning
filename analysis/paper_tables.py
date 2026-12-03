@@ -41,7 +41,6 @@ import compute_on_manifold as C  # noqa: E402
 BENCH_LABEL = {"fisher_kpp": "B1 (Fisher-KPP)", "lotka_volterra": "B2 (Lotka-Volterra)",
                "schnakenberg": "B3 (Schnakenberg)", "sir": "B4 (SIR)",
                "mass_action": "B5 (mass-action)"}
-MULTI = ("lotka_volterra", "schnakenberg", "sir", "mass_action")
 ARMS = (("con", "constrained"), ("uncon", "unconstrained"), ("soft", "soft"))
 ARM_LABEL = {"constrained": "con.", "unconstrained": "uncon.", "soft": "pen."}
 TUBE = "f_errors_tube_alpha0p1"
@@ -98,14 +97,8 @@ def comparison_arm(root, bench, seed, arm, key):
 
 def tables_2_3(root):
     section("Table 2: recovery quality (tube error [IQR], state error, diffusion errors)")
-    rec = [load(p) for p in sorted(glob.glob(str(root / "recovery" / "fisher_kpp_s*" / "summary.json")))]
-    tube = [s[TUBE]["L2_rel"] for s in rec]
-    q1, q3 = iqr(tube)
-    D = [[abs(a - t) / t for a, t in zip(s["D_hat_mean_per_species"], s["D_true"])] for s in rec]
-    print(f"{BENCH_LABEL['fisher_kpp']:20s} con.   {pct(med(tube))} [{100*q1:.0f},{100*q3:.0f}]  "
-          f"state {pct(med([s['state_error_rel'] for s in rec]), 2)}  D {fmt_d(d_errors(D))}")
     t3 = {}
-    for b in MULTI:
+    for b in BENCH_LABEL:
         for arm, key in ARMS:
             rows = [comparison_arm(root, b, s, arm, key) for s in range(10)]
             tube = [r[TUBE]["L2_rel"] for _, r in rows]
@@ -120,7 +113,7 @@ def tables_2_3(root):
     print("(B5 tube ratio not reported in the paper; see the text of Subsection 5.2.)")
 
     section("Table 3: quasipositivity violation Q and stress roll-out negativity (median (min/max))")
-    for b in MULTI:
+    for b in BENCH_LABEL:
         for _, key in ARMS:
             rows = t3[(b, key)]
             q = [r["qpos_viol_of_f_bar"]["max"] for _, r in rows]
@@ -144,7 +137,7 @@ def text_section5(root, t3):
           + ", ".join(f"{b.split()[0]} {rates[k]:.2g}" for k, b in BENCH_LABEL.items()))
 
     print("smallest state values in the data (seed 0) vs. support of chi^m, which vanishes for u_n >= 0.075:")
-    for b in MULTI:
+    for b in BENCH_LABEL:
         s = load(root / "comparison" / f"{b}_s0_con" / "summary.json")["args"]
         u = A._regen_u_true(A.B.REGISTRY[b](), s["n_ICs"], s["nx"], s["nt"], s["seed"])
         print(f"  {BENCH_LABEL[b]:20s} min over data {u.min():.3g}")

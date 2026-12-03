@@ -1,0 +1,71 @@
+{
+  "args": {
+    "bench_name": "fisher_kpp",
+    "epochs": 1500,
+    "warm_epochs": 250,
+    "n_ICs": 4,
+    "nx": 129,
+    "nt": 81,
+    "T": null,
+    "width": 64,
+    "depth": 3,
+    "activation": "relu",
+    "chi_kind": "quintic",
+    "eps": 0.05,
+    "noise_std": 0.001,
+    "lam_end": 1000.0,
+    "mu_end": 1000.0,
+    "seed": 4,
+    "out": "runs/comparison/fisher_kpp_s4_soft",
+    "arms": "soft",
+    "soft_weight": 10.0
+  },
+  "bench": {
+    "name": "fisher_kpp",
+    "N": 1,
+    "d_true": [
+      0.01
+    ]
+  },
+  "soft": {
+    "enabled": false,
+    "eta_qpos": 10.0,
+    "f_errors": {
+      "Linf_per_n": [
+        0.0673474669456482
+      ],
+      "Linf": 0.0673474669456482,
+      "L2": 0.013438289053738117
+    },
+    "state_error_rel": 0.0023839398414224277,
+    "D_hat_mean_per_species": [
+      0.01051694992929697
+    ],
+    "D_true": [
+      0.01
+    ],
+    "state_negativity_uhat": 0.0018481169827282429,
+    "state_negativity_hard": 0.0,
+    "qpos_viol_of_f_bar": {
+      "per_n": [
+        0.0
+      ],
+      "max": 0.0
+    },
+    "elapsed_sec": 248.4159905910492,
+    "f_errors_tube_alpha0p1": {
+      "L2_abs": 0.011015207547309483,
+      "Linf_abs": 0.07858229117149679,
+      "L2_rel": 0.1994804222252472,
+      "Linf_rel": 0.314348386636297,
+      "f_true_L2": 0.05521949184001349,
+      "f_true_Linf": 0.24998471286069293,
+      "alpha": 0.1,
+      "tube_radius_per_species": [
+        0.106576143193163
+      ],
+      "n_points": 4000,
+      "frac_clipped": 0.4105
+    }
+  }
+}
